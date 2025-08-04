@@ -1,0 +1,26 @@
+{
+  "name": "notion-upload-cli",
+  "version": "1.0.0",
+  "description": "A CLI wrapper for uploading markdown files to Notion",
+  "main": "notion-upload.ts",
+  "bin": {
+    "notion": "./notion-upload.ts"
+  },
+  "scripts": {
+    "upload": "bun run notion-upload.ts",
+    "dev": "bun --watch notion-upload.ts",
+    "type-check": "tsc --noEmit",
+    "test": "bun run test-upload.ts",
+    "build": "bun build notion-upload.ts --outdir ./dist --target node"
+  },
+  "dependencies": {
+    "@types/glob": "^9.0.0",
+    "@vrerv/md-to-notion": "^1.1.1",
+    "glob": "^11.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.1.0",
+    "typescript": "^5.9.2"
+  },
+  "packageManager": "pnpm@10.11.0"
+}
